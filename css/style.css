@@ -1416,3 +1416,106 @@ button.juz-open { border: 0; background: none; color: inherit; text-align: start
 .qa-ex { padding: 8px 0; border-bottom: 1px solid var(--border); }
 .qa-prog { height: 10px; border-radius: 6px; background: var(--border); margin: 10px 0 6px; overflow: hidden; } .qa-prog i { display: block; height: 100%; background: linear-gradient(90deg, #1d7a5c, var(--gold)); }
 .qa-inst { margin-top: 6px; color: #b3261e; font-weight: 700; }
+
+/* ================= ثيم «غيث» (جديد — بنفسجي، لا يغيّر أي ثيم آخر) =================
+   data-theme="dark" + data-skin="ghaith" */
+:root[data-skin="ghaith"] {
+  --bg: #120a26;
+  --surface: #1b1138;
+  --surface-2: #261a4b;
+  --text: #f4effd;
+  --muted: #a99bcc;
+  --primary: #b79cff;
+  --primary-2: #cdb8ff;
+  --gold: #f3c98b;
+  --gold-soft: #2c2050;
+  --border: #2f2259;
+  --shadow: 0 10px 28px rgba(5, 2, 20, .55);
+  --radius: 22px;
+}
+:root[data-skin="ghaith"] body {
+  background-color: var(--bg);
+  background-image: radial-gradient(130% 55% at 50% -8%, rgba(150, 98, 255, .34), transparent 62%), radial-gradient(90% 40% at 100% 100%, rgba(240, 140, 90, .10), transparent 60%);
+  background-attachment: fixed;
+}
+:root[data-skin="ghaith"] .topbar { background: color-mix(in srgb, #120a26 82%, transparent); border-bottom: 1px solid rgba(183, 156, 255, .14); }
+:root[data-skin="ghaith"] .topbar h1 { color: var(--gold); font-family: 'Amiri', serif; font-size: 1.45rem; text-align: center; }
+:root[data-skin="ghaith"] .icon-btn { background: var(--surface-2); color: var(--primary-2); border: 1px solid var(--border); }
+:root[data-skin="ghaith"] .card { background: linear-gradient(170deg, #1d1340 0%, #170e32 100%); border: 1px solid var(--border); }
+:root[data-skin="ghaith"] .card h3 { color: var(--gold); font-family: 'Amiri', serif; font-size: 1.1rem; }
+:root[data-skin="ghaith"] .card h3::after { content: ''; flex: 1; height: 1px; margin-inline-start: 8px; background: linear-gradient(90deg, rgba(183, 156, 255, .5), transparent); }
+:root[data-skin="ghaith"] .ayah-text, :root[data-skin="ghaith"] .hadith-text { color: #f4effd; }
+:root[data-skin="ghaith"] .btn { background: linear-gradient(135deg, #b79cff, #7a55e6); color: #12082a; box-shadow: 0 6px 18px rgba(140, 100, 240, .38); }
+:root[data-skin="ghaith"] .btn.ghost { background: var(--surface-2); color: var(--text); box-shadow: none; border: 1px solid var(--border); }
+:root[data-skin="ghaith"] .chip { background: var(--surface-2); border-color: var(--border); }
+:root[data-skin="ghaith"] .chip.active { background: linear-gradient(135deg, #b79cff, #7a55e6); color: #12082a; }
+:root[data-skin="ghaith"] .seg { background: #0d061d; }
+:root[data-skin="ghaith"] .seg button.active { background: var(--surface-2); color: var(--gold); }
+:root[data-skin="ghaith"] .counter-btn { background: linear-gradient(135deg, #b79cff, #7a55e6); color: #12082a; }
+:root[data-skin="ghaith"] .zikr.done .counter-btn { background: #33256a; color: var(--gold); }
+:root[data-skin="ghaith"] .progress > div { background: linear-gradient(90deg, #cdb8ff, #8f6bf0); }
+:root[data-skin="ghaith"] .toast { background: #cdb8ff; color: #12082a; }
+:root[data-skin="ghaith"] .search, :root[data-skin="ghaith"] .rd-search { background: var(--surface); border-color: var(--border); color: var(--text); border-radius: 16px; }
+:root[data-skin="ghaith"] .mini-row { background: #1d1340; }
+:root[data-skin="ghaith"] .g-ok { color: #cdb8ff; background: rgba(183, 156, 255, .14); }
+
+/* الشريط السفلي */
+:root[data-skin="ghaith"] .tabbar { background: rgba(16, 9, 36, .96); border-top: 1px solid rgba(183, 156, 255, .2); box-shadow: 0 -8px 26px rgba(0, 0, 0, .5); }
+:root[data-skin="ghaith"] .tabbar button { position: relative; }
+:root[data-skin="ghaith"] .tabbar button.active { color: var(--gold); }
+:root[data-skin="ghaith"] .tabbar button.active::before { content: ''; position: absolute; top: 0; width: 26px; height: 3px; border-radius: 3px; background: var(--gold); }
+
+/* بطاقة الصلاة القادمة (كما في المرجع: سماء بنفسجية وأفق دافئ) */
+:root[data-skin="ghaith"] .dash-prayer {
+  background: linear-gradient(180deg, rgba(22, 10, 50, 0) 0%, rgba(14, 6, 34, .35) 45%, rgba(14, 6, 34, .9) 100%), url("../icons/ghaith/hero.jpg") center / cover no-repeat, #1b1138;
+  border: 1px solid rgba(183, 156, 255, .35); box-shadow: 0 18px 40px rgba(5, 2, 22, .6); border-radius: 28px;
+}
+:root[data-skin="ghaith"] .dash-hijri { color: var(--gold); }
+:root[data-skin="ghaith"] .dash-loc svg { color: var(--gold); }
+:root[data-skin="ghaith"] .dash-next > b { color: #fff; font-size: 2.2rem; }
+:root[data-skin="ghaith"] .dash-pill { background: rgba(183, 156, 255, .22); border-color: rgba(205, 184, 255, .5); }
+:root[data-skin="ghaith"] .dash-pill svg { color: var(--gold); }
+:root[data-skin="ghaith"] .dash-pill #dCd { color: #fff; }
+:root[data-skin="ghaith"] .dash-times { background: rgba(14, 7, 32, .74); border-color: rgba(183, 156, 255, .2); }
+:root[data-skin="ghaith"] .dash-t.on { background: linear-gradient(160deg, #5a3fb8, #2a1a5c); color: var(--gold); box-shadow: 0 0 0 1px rgba(205, 184, 255, .5); }
+:root[data-skin="ghaith"] .dash-t.on b { color: var(--gold); }
+:root[data-skin="ghaith"] .dash-line { background: rgba(183, 156, 255, .12); color: var(--gold); }
+:root[data-skin="ghaith"] .dash-stats button { background: rgba(8, 3, 22, .35); border-color: var(--border); }
+:root[data-skin="ghaith"] .dash-fri-ic { background: radial-gradient(circle at 35% 30%, #4a3499, #1b1138 70%); box-shadow: 0 0 0 1px rgba(183, 156, 255, .4); }
+:root[data-skin="ghaith"] .dash-fri-t em { background: rgba(183, 156, 255, .22); }
+:root[data-skin="ghaith"] .dedication { background: linear-gradient(160deg, #20154a 0%, #150c30 100%); border: 1px solid rgba(183, 156, 255, .4); }
+:root[data-skin="ghaith"] .ded-photo { border-color: var(--gold); box-shadow: 0 0 0 5px rgba(183, 156, 255, .2), 0 0 30px rgba(150, 110, 255, .3); }
+:root[data-skin="ghaith"] .ded-name { color: var(--gold); }
+:root[data-skin="ghaith"] .dash-sec { color: var(--gold); text-align: start; font-size: 1.3rem; margin: 22px 4px 8px; }
+
+/* بطاقات الأقسام: صورتان في كل صف، وغلاف لكل قسم */
+:root[data-skin="ghaith"] .grid.gh-grid, :root[data-skin="ghaith"] .dash-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+:root[data-skin="ghaith"] .tile.gh-cover, :root[data-skin="ghaith"] .dash-grid .tile {
+  position: relative; overflow: hidden; min-height: 132px; padding: 0; justify-content: flex-end; align-items: stretch; gap: 0;
+  border: 1px solid rgba(183, 156, 255, .3); border-radius: 22px; color: #fff;
+  background: linear-gradient(180deg, rgba(14, 6, 34, 0) 30%, rgba(14, 6, 34, .88) 100%), var(--cv, none) center / cover no-repeat, #1b1138;
+  font-size: .98rem; text-align: start; line-height: 1.3;
+}
+:root[data-skin="ghaith"] .tile.gh-cover .ic, :root[data-skin="ghaith"] .dash-grid .tile .ic { display: none; }
+:root[data-skin="ghaith"] .tile.gh-cover { padding: 0 12px 11px; }
+:root[data-skin="ghaith"] .tile.gh-cover small { color: #d9ccf5; font-weight: 500; }
+:root[data-skin="ghaith"] .dash-grid .tile.gh-cover { padding: 0 12px 11px; }
+:root[data-skin="ghaith"] .tile.gh-cover:active { border-color: var(--gold); }
+
+/* القرآن: كل سورة بغلافها، صورتان في كل صف */
+:root[data-skin="ghaith"] #qbody > .card, :root[data-skin="ghaith"] #qbody #list { background: none; border: 0; box-shadow: none; padding: 0 !important; }
+:root[data-skin="ghaith"] .gh-surah-grid { display: grid !important; grid-template-columns: repeat(2, 1fr); gap: 12px; background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+:root[data-skin="ghaith"] .surah-item.gh-surah {
+  position: relative; overflow: hidden; min-height: 150px; padding: 12px; width: auto; flex-direction: column; align-items: stretch; justify-content: space-between; gap: 0;
+  border: 1px solid rgba(183, 156, 255, .3); border-radius: 22px; box-shadow: var(--shadow);
+  background: linear-gradient(180deg, rgba(14, 6, 34, .12) 20%, rgba(14, 6, 34, .9) 100%), var(--cv) center / cover no-repeat, #1b1138;
+}
+:root[data-skin="ghaith"] .gh-surah .surah-num { width: 34px; height: 34px; color: var(--gold); background: rgba(14, 6, 34, .55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 2l5 6.5 8 .5-.5 8 5.5 3-5.5 3 .5 8-8 .5-5 6.5-5-6.5-8-.5.5-8L2 20l5.5-3-.5-8 8-.5z' fill='none' stroke='%23f3c98b' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat; border-radius: 50%; font-size: .8rem; }
+:root[data-skin="ghaith"] .gh-surah .surah-info { flex: none; }
+:root[data-skin="ghaith"] .gh-surah .surah-info b { color: #fff; font-size: 1.45rem; text-shadow: 0 2px 10px rgba(0, 0, 0, .7); }
+:root[data-skin="ghaith"] .gh-surah .surah-info small { color: #e1d6fa; }
+
+/* الإذاعة */
+:root[data-skin="ghaith"] .rd-hero { background: linear-gradient(rgba(14, 6, 34, .35), rgba(14, 6, 34, .85)), var(--cv, none) center / cover, #1b1138; border: 1px solid rgba(183, 156, 255, .35); min-height: 130px; }
+:root[data-skin="ghaith"] .rd-hero .btn { background: #e6dcff; color: #1b1138; }
+:root[data-skin="ghaith"] .rd-h { color: var(--gold); }

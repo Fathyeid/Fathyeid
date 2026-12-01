@@ -73,10 +73,11 @@
 
   function applyTheme() {
     const brown = settings.theme === 'brown';
-    const dark = brown || settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    const ghaith = settings.theme === 'ghaith';
+    const dark = brown || ghaith || settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    if (brown) document.documentElement.dataset.skin = 'brown'; else delete document.documentElement.dataset.skin;
-    $('meta[name="theme-color"]').content = brown ? '#0b0d0c' : dark ? '#0b1512' : '#0d3b2e';
+    if (brown) document.documentElement.dataset.skin = 'brown'; else if (ghaith) document.documentElement.dataset.skin = 'ghaith'; else delete document.documentElement.dataset.skin;
+    $('meta[name="theme-color"]').content = ghaith ? '#120b24' : brown ? '#0b0d0c' : dark ? '#0b1512' : '#0d3b2e';
   }
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
 
@@ -170,7 +171,7 @@
 
   // ---------- الرئيسية ----------
   function renderHome() {
-    if (document.documentElement.dataset.skin === 'brown') return renderDash();
+    if (['brown', 'ghaith'].includes(document.documentElement.dataset.skin)) return renderDash();
     const now = new Date();
     const ayah = DAILY_AYAT[dayIndex() % DAILY_AYAT.length];
     const hadith = DAILY_HADITH[dayIndex() % DAILY_HADITH.length];
@@ -332,7 +333,7 @@
         <div class="ded-actions"><button class="btn ded-btn" data-go="zikr/deceased">🤲 أدعية للمتوفى</button></div>
       </section>
 
-      <h3 class="dash-sec">الأقسام</h3>
+      <h3 class="dash-sec">${document.documentElement.dataset.skin === 'ghaith' ? 'اكتشف اليوم' : 'الأقسام'}</h3>
       <div class="grid dash-grid">${DASH_TILES.map(([r, i, n]) => `<button class="tile" data-go="${r}"><span class="ic">${i}</span>${n}</button>`).join('')}</div>
       <div id="homeExtras"></div>
       <div class="card"><h3>📖 آية اليوم</h3><p class="ayah-text">﴿${ayah.text}﴾</p><div class="ref">${ayah.ref}</div></div>`;
@@ -835,7 +836,7 @@
       </div>
       <div class="card">
         <h3>🎨 المظهر</h3>
-        <div class="seg" id="theme" style="flex-wrap:wrap"><button data-v="auto">تلقائي</button><button data-v="light">فاتح</button><button data-v="dark">داكن</button><button data-v="brown">🌙 أسمر</button></div>
+        <div class="seg" id="theme" style="flex-wrap:wrap"><button data-v="auto">تلقائي</button><button data-v="light">فاتح</button><button data-v="dark">داكن</button><button data-v="brown">🌙 أسمر</button><button data-v="ghaith">💜 غيث</button></div>
       </div>
       ${NATIVE ? '' : `<div class="card"><h3>📱 تطبيق أندرويد</h3><p class="muted" style="margin:0 0 10px;font-size:.9rem">ثبّت نسخة أندرويد ليصلك تنبيه الأذان عند كل صلاة حتى والهاتف مقفول.</p><a class="btn block" href="https://movodjdwghharkfrgqtv.supabase.co/functions/v1/athar-update?dl=apk">⬇️ تحميل التطبيق (APK)</a></div>`}
       ${NATIVE ? `<div class="card"><h3>🔄 التحديثات</h3><p class="muted" style="margin:0 0 10px;font-size:.9rem">رقم النسخة الحالية: ${arG(BUILD.code || 0)}. تصل التحديثات تلقائياً في الخلفية وتعمل عند فتح التطبيق.</p><button class="btn ghost block" id="chkUpd">التحقق من وجود تحديث</button></div>` : ''}
