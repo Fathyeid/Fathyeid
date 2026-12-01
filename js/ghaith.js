@@ -8,7 +8,7 @@
     quran: 'quran', surah: 'quran', juz: 'quran', khatma: 'khatma', hifz: 'hifz', hifzp: 'hifz', hifzplan: 'hifz', repeat: 'hifz',
     audio: 'audio', radio: 'radio', ibtihal: 'ibtihal', azkar: 'azkar', zikr: 'azkar', azcat: 'azkar', azfav: 'azkar', azlists: 'azkar', azset: 'azkar', azabout: 'library',
     tasbih: 'tasbih', hadith: 'hadith', qa: 'academy', academy: 'academy', ch30: 'challenge', hj: 'hajj', kids: 'kids',
-    enc: 'library', lib: 'library', prayers: 'prayers', tracker: 'prayers', qibla: 'qibla', calendar: 'calendar',
+    enc: 'library', lib: 'library', prayers: 'prayers', mosques: 'mosques', tracker: 'prayers', qibla: 'qibla', calendar: 'calendar',
     qz: 'quiz', dawah: 'dawah', names: 'names', calc: 'calc', fiqh: 'fiqh', bookmarks: 'khatma',
   };
   const POOL = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'];

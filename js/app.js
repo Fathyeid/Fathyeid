@@ -215,6 +215,7 @@
         <button class="tile" data-go="dawah"><span class="ic">🎬</span>المكتبة الدعوية</button>
         <button class="tile" data-go="zikr/${zikrKey}"><span class="ic">${AZKAR[zikrKey].icon}</span>${AZKAR[zikrKey].title}</button>
         <button class="tile" data-go="prayers"><span class="ic">🕌</span>المواقيت</button>
+        <button class="tile" data-go="mosques"><span class="ic">📍</span>المساجد القريبة</button>
         <button class="tile" data-go="tasbih"><span class="ic">📿</span>السبحة</button>
         <button class="tile" data-go="qibla"><span class="ic">🧭</span>القبلة</button>
         <button class="tile" data-go="names"><span class="ic">✨</span>الأسماء الحسنى</button>
@@ -265,7 +266,7 @@
     ['«خيركم من تعلّم القرآن وعلّمه»', 'رواه البخاري'],
     ['﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ﴾', 'البقرة: ٤٥'],
   ];
-  const DASH_TILES = [['hj', '🕋', 'الحج والعمرة'], ['qa', '🕋', 'أكاديمية القرآن'], ['ch30', '🌙', 'تحدي ٣٠ يوم'], ['quran', '📖', 'القرآن'], ['audio', '🎧', 'الصوتيات'], ['radio', '📻', 'الإذاعة'], ['ibtihal', '🎙️', 'الابتهالات'], ['enc', '🏛️', 'الموسوعات'], ['lib/all', '📚', 'المكتبة'], ['azkar', '📿', 'الأذكار'], ['hifz', '🧠', 'الحفظ'], ['hadith', '📜', 'الحديث'], ['dawah', '🎬', 'الدعوية'], ['academy', '🎓', 'الأكاديمية'], ['qz', '🎯', 'اختبر علمك'], ['kids', '🧒', 'موسوعة الطفل'], ['qibla', '🧭', 'القبلة'], ['names', '✨', 'الأسماء'], ['tasbih', '🤍', 'السبحة'], ['calendar', '📅', 'التقويم'], ['khatma', '📗', 'الختمة'], ['tracker', '✅', 'صلواتي'], ['calc', '🧮', 'الحاسبات'], ['fiqh', '⚖️', 'الموسوعة الفقهية'], ['bookmarks', '🔖', 'العلامات']];
+  const DASH_TILES = [['mosques', '🕌', 'المساجد القريبة'], ['hj', '🕋', 'الحج والعمرة'], ['qa', '🕋', 'أكاديمية القرآن'], ['ch30', '🌙', 'تحدي ٣٠ يوم'], ['quran', '📖', 'القرآن'], ['audio', '🎧', 'الصوتيات'], ['radio', '📻', 'الإذاعة'], ['ibtihal', '🎙️', 'الابتهالات'], ['enc', '🏛️', 'الموسوعات'], ['lib/all', '📚', 'المكتبة'], ['azkar', '📿', 'الأذكار'], ['hifz', '🧠', 'الحفظ'], ['hadith', '📜', 'الحديث'], ['dawah', '🎬', 'الدعوية'], ['academy', '🎓', 'الأكاديمية'], ['qz', '🎯', 'اختبر علمك'], ['kids', '🧒', 'موسوعة الطفل'], ['qibla', '🧭', 'القبلة'], ['names', '✨', 'الأسماء'], ['tasbih', '🤍', 'السبحة'], ['calendar', '📅', 'التقويم'], ['khatma', '📗', 'الختمة'], ['tracker', '✅', 'صلواتي'], ['calc', '🧮', 'الحاسبات'], ['fiqh', '⚖️', 'الموسوعة الفقهية'], ['bookmarks', '🔖', 'العلامات']];
   function renderDash() {
     const now = new Date();
     const t = timesFor(now);
